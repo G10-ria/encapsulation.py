@@ -1,0 +1,21 @@
+#encapsulation
+
+class BankAccount:
+    def __init__(self, balance,name,acc_no):
+        self.__balance = balance  #private attribute
+        self._name = name #protected attribute
+        self.acc_no = acc_no #public attribute
+
+    def deposit(self, amount):
+        self.__balance += amount
+        return f"New Balance: {self.__deposit}"
+    
+    def get__balance(self):
+        return self.__balance 
+    
+account = BankAccount(1000, "grace" ,1234)
+print(account.get__balance()) #allowed
+#print(account.__balance)
+#print(account.__deposit(2000))
+print(account._name)
+print(account.acc_no)
